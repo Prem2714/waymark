@@ -1,0 +1,100 @@
+
+[
+  {
+    "id": "admin-user-01",
+    "name": "Admin User",
+    "email": "admin@waymark.com",
+    "role": "admin",
+    "location": "HQ",
+    "kissanId": "N/A",
+    "aadharNumber": "N/A",
+    "mobile": "+910000000000"
+  },
+  {
+    "id": "farmer-1",
+    "name": "Rajesh Kumar",
+    "email": "rajesh.k@example.com",
+    "role": "farmer",
+    "location": "Punjab, India",
+    "kissanId": "PB123456",
+    "aadharNumber": "123456789012",
+    "mobile": "+919876543210"
+  },
+  {
+    "id": "farmer-2",
+    "name": "Sunita Devi",
+    "email": "sunita.d@example.com",
+    "role": "farmer",
+    "location": "Haryana, India",
+    "kissanId": "HR654321",
+    "aadharNumber": "210987654321",
+    "mobile": "+919876543211"
+  },
+  {
+    "id": "farmer-3",
+    "name": "Amit Singh",
+    "email": "amit.s@example.com",
+    "role": "farmer",
+    "location": "Uttar Pradesh, India",
+    "kissanId": "UP789012",
+    "aadharNumber": "345678901234",
+    "mobile": "+919876543212"
+  },
+  {
+    "id": "farmer-4",
+    "name": "Meena Kumari",
+    "email": "meena.k@example.com",
+    "role": "farmer",
+    "location": "Rajasthan, India",
+    "kissanId": "RJ543210",
+    "aadharNumber": "987654321098",
+    "mobile": "+919876543213"
+  },
+  {
+    "id": "dealer-1",
+    "name": "Agro Deals Inc.",
+    "email": "contact@agrodeals.com",
+    "role": "dealer",
+    "location": "Mumbai, India",
+    "aadharNumber": "456789012345",
+    "mobile": "+918765432109"
+  },
+  {
+    "id": "dealer-2",
+    "name": "GreenHarvest Trading",
+    "email": "sales@greenharvest.com",
+    "role": "dealer",
+    "location": "Delhi, India",
+    "aadharNumber": "567890123456",
+    "mobile": "+918765432108"
+  },
+  {
+    "name": "bhavithran",
+    "email": "bhavaithran@farm.com",
+    "mobile": "+911111111111",
+    "role": "farmer",
+    "location": "Tamil Nadu, India",
+    "kissanId": "TN098765",
+    "aadharNumber": "123456789012",
+    "id": "a9a3b68c-2b81-4e78-9a3b-6c8c2b814e78"
+  },
+  {
+    "name": "AgriMaker",
+    "email": "dsjbhshj@farm.com",
+    "mobile": "+919999999999",
+    "role": "dealer",
+    "location": "Rajasthan",
+    "aadharNumber": "",
+    "id": "c50eab66-53b3-45a8-b991-f6624e86373f"
+  },
+  {
+    "name": " m,., ;/ ,/;. ,/.; ̣/",
+    "email": "",
+    "mobile": "+917787412121",
+    "role": "farmer",
+    "location": "asdfghjktrytugytugyuygugyuyguygiik",
+    "kissanId": "",
+    "aadharNumber": "000000000000",
+    "id": "57252714-8eb6-4192-bd0b-7594946cbf66"
+  }
+]
